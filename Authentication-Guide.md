@@ -60,28 +60,5 @@ curl -X POST https://furniture-api-1-8h05.onrender.com/api/auth/login \
 }
 ```
 
----
 
-### 3. Access Protected Endpoints
-- **Description**: Include the JWT token in the `Authorization` header for protected routes.
-
-#### Example Request
-```bash
-curl -X GET https://furniture-api-1-8h05.onrender.com/api/protected-route \
--H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NzY1ODVhYTdmZmM1NDkzZWFkM2JiZTkiLCJpYXQiOjE2NzE2Nzg5NzIsImV4cCI6MTY3MTc2NTM3Mn0.abc123xyz456"
-```
-
-#### Example Response
-```json
-{
-  "message": "You have accessed a protected route.",
-  "data": { ... }
-}
-```
-
----
-
-## Notes
-- Replace placeholder values in example requests with actual data.
-- Ensure the API is running and accessible at the base URL.
 
