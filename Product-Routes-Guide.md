@@ -16,7 +16,7 @@ The Furniture API includes endpoints to manage products. Below is the guide to u
 
 #### Example Request
 ```bash
-curl -X POST https://furniture-api-1-8h05.onrender.com/api/products \
+curl -X POST https://furniture-api-i01f.onrender.com/api/products \
 -H "Content-Type: application/json" \
 -d '{
   "name": "Elegant Table",
