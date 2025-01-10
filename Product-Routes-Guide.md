@@ -2,7 +2,7 @@
 
 This document provides details on how to use the API endpoints for the Furniture API.
 
-**Base URL**: `https://furniture-api-1-8h05.onrender.com/`
+**Base URL**: `[furniture-api-i01f.onrender.com/](https://furniture-api-i01f.onrender.com/)`
 
 ## Product Routes Guide
 
