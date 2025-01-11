@@ -62,6 +62,8 @@ The primary goal was to enhance the Furniture API by introducing inventory manag
        "quantity": 2
      }
      ```
+![image](https://github.com/user-attachments/assets/10d7a9ca-f59e-47fb-8c27-e16ca44c7f49)
+
 
 2. **Restock Items**
    - **Endpoint**: `POST /api/inventory/restock`
@@ -72,6 +74,8 @@ The primary goal was to enhance the Furniture API by introducing inventory manag
        "quantity": 10
      }
      ```
+![image](https://github.com/user-attachments/assets/3cd573a1-c6f5-410b-919c-87557deecee7)
+
 
 3. **Get Low Stock Products**
    - **Endpoint**: `GET /api/inventory/low-stock?threshold=5`
@@ -93,16 +97,6 @@ The primary goal was to enhance the Furniture API by introducing inventory manag
        ]
      }
      ```
-
----
-
-#### **Testing**
-Basic tests were suggested to verify the functionality:
-- Ensure stock is correctly reduced or increased.
-- Validate error cases for invalid product IDs or insufficient stock.
-- Check that low-stock products are retrieved accurately.
-
-Tests can be written using frameworks like **Jest** or **Mocha**.
 
 ---
 
