@@ -88,7 +88,7 @@ Content-Type: application/json
 ```
 ### Response:
 {
-  "message": "Coupon WELCOME10 cannot be combined with other coupons."
+    "message": "Coupon WELCOME10 cannot be used with one of the applied coupons."
 }
 
 
