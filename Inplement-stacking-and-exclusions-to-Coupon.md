@@ -144,7 +144,3 @@ exports.applyCoupon = async (req, res) => {
 
 3. **Analytics**:
    - Track which coupons are frequently excluded or stacked for better promotion strategies.
-
----
-
-This approach ensures robust handling of stacking and exclusions in your Furniture API's coupon system. Let me know if you need help with testing or further refinements! 🚀
