@@ -47,7 +47,7 @@ Content-Type: application/json
 {
   "message": "Coupon applied successfully",
   "discount": 5,
-  "discountedPrice": 175
+  "discountedPrice": 195
 }
 ```
 
