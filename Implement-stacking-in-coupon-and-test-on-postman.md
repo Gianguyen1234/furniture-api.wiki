@@ -77,4 +77,19 @@ Content-Type: application/json
 }
 ```
 
+## Exclusion:
+```json
+{
+  "code": "WELCOME10",
+  "cartTotal": 200,
+  "productId": "63e5a4a4b3f1b2c5d8e0bca7",
+  "appliedCoupons": ["BLACKFRIDAY20"]
+}
+```
+### Response:
+{
+  "message": "Coupon WELCOME10 cannot be combined with other coupons."
+}
+
+
 
